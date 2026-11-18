@@ -42,6 +42,8 @@ mean and SD columns; `table3_correlations.csv` is Table 3.
 Seed once, then draw in order:
 
 ```python
+import numpy as np
+
 np.random.seed(0)
 tpc_sd        = np.random.uniform(10, 30, 12)     # Table 1 TPC SD            positions   0-11
 dpph_sd       = np.random.uniform(5, 15, 12)      # Table 1 DPPH IC50 SD                 12-23
